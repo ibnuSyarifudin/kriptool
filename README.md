@@ -1,4 +1,4 @@
-# stego.py — Kripto-Steganografi Tabel Periodik
+# kriptool.py — Kripto-Steganografi Tabel Periodik
 
 Tool CLI Python: teks → unsur tabel periodik → biner → dilampirkan di akhir file foto (JPEG/PNG).
 
